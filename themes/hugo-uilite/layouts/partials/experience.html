@@ -18,6 +18,10 @@
         </a>
         {{ end }}
         <p class="">{{ $element.description }}</p>
+        {{ $details := $element.details }}
+        {{ if $details }}
+        <p class="">{{ $details }}</p>
+        {{ end }}
       </div>
     </div>
     {{ end }}

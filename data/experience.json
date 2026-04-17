@@ -1,35 +1,40 @@
 {
 	"title" : "Experiences",
 	"experience" : [
+
+
 		{
-			"timeperiod" : "Décembre 2021 à Present",
+			"timeperiod" : "2025",
+			"company" : "SENSOFT",
+			"website": "https://www.sensoft.sn/",
+			"description" : "Consultant Analyste fonctionnel & Développeur Sénior Backend Java | Spring Boot",
+			"details": "Audit d’une application de monétique privative, rédaction du cahier des charges et collaboration avec les développeurs pour une livraison en 8 mois (méthode Agile) Analyse, conception et développement des APIs de gestion des transactions à la station de service et automatisation des opérations"
+		},
+		{
+			"timeperiod" : "2021 - 2025",
 			"company" : "ANSD",
 			"website": "https://www.ansd.sn/",
-			"description" : "Consultant développeur | ingénieur logiciel"
+			"description" : "Senior Développeur Backend Java Spring Boot & Data Engineering",
+			"details": "Rapport d’audit de l’existant- Spécifications fonctionnelles et techniques des besoins - Cahier des charges - Conception, développement et exploitation d’applications (Portail  AGRIDATA - Porail NINEA - Portail Interopérabilité) Environnement : Java, Spring Boot, Postgres, MongoDB GitLab, Jenkins, Docker"
 		},
 		{
-			"timeperiod" : "Janvier 2022 - Décembre 2022",
-			"company" : "UVS",
-			"website": "https://www.unchk.sn/",
-			"description" : "Enseignant associé en informatique"
-		},
-		{
-			"timeperiod" : "Juil - Décembre 2021",
-			"company" : "Demarch SUARL",
+			"timeperiod" : "2021",
+			"company" : "Demarch Suarl",
 			"website": "https://www.demarch.sn",
-			"description" : "Développeur Full-Stack PHP/Symfony"
+			"description" : "Développeur web Full Stack Java Spring Boot & ReactJS",
+			"details":"Conception, développement et exploitation d’une plateforme Web de gestion électronique de documents (GED) et du moteur de workflow automatisé. Apis Intégration des solutions de signature électronique (DocuSign, Yousign, Environnement : PHP, Symfony, Postgres, Github, HTML, Css, JavaScript, Bootstrap, jQuery)"
 		},
 		{
-			"timeperiod" : "Fev 2020 - Aug 2020",
+			"timeperiod" : "2020",
 			"company" : "Proged solutions",
 			"website": "https://www.progedsolutions.tn",
-			"description" : "Intégrateur de solutions SharePoint/Microsoft 365"
+			"description" : "Stagiaire intégrateur de solutions SharePoint/Microsoft 365"
 		},
 		{
-			"timeperiod" : "Fev 2018 - Aug 2018",
+			"timeperiod" : "2018",
 			"company" : "Djagora Academy",
 			"website": "http://djagora.factorycampus.net/",
-			"description" : "Stagiaire développeur C#"
+			"description" : "Stagiaire Développeur web"
 		}
 	]
 }
