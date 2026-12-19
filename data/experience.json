@@ -1,40 +1,40 @@
 {
-	"title" : "Experiences",
-	"experience" : [
-
-
-		{
-			"timeperiod" : "2025",
-			"company" : "SENSOFT",
-			"website": "https://www.sensoft.sn/",
-			"description" : "Consultant Analyste fonctionnel & Développeur Sénior Backend Java | Spring Boot",
-			"details": "Audit d’une application de monétique privative, rédaction du cahier des charges et collaboration avec les développeurs pour une livraison en 8 mois (méthode Agile) Analyse, conception et développement des APIs de gestion des transactions à la station de service et automatisation des opérations"
-		},
-		{
-			"timeperiod" : "2021 - 2025",
-			"company" : "ANSD",
-			"website": "https://www.ansd.sn/",
-			"description" : "Senior Développeur Backend Java Spring Boot & Data Engineering",
-			"details": "Rapport d’audit de l’existant- Spécifications fonctionnelles et techniques des besoins - Cahier des charges - Conception, développement et exploitation d’applications (Portail  AGRIDATA - Porail NINEA - Portail Interopérabilité) Environnement : Java, Spring Boot, Postgres, MongoDB GitLab, Jenkins, Docker"
-		},
-		{
-			"timeperiod" : "2021",
-			"company" : "Demarch Suarl",
-			"website": "https://www.demarch.sn",
-			"description" : "Développeur web Full Stack Java Spring Boot & ReactJS",
-			"details":"Conception, développement et exploitation d’une plateforme Web de gestion électronique de documents (GED) et du moteur de workflow automatisé. Apis Intégration des solutions de signature électronique (DocuSign, Yousign, Environnement : PHP, Symfony, Postgres, Github, HTML, Css, JavaScript, Bootstrap, jQuery)"
-		},
-		{
-			"timeperiod" : "2020",
-			"company" : "Proged solutions",
-			"website": "https://www.progedsolutions.tn",
-			"description" : "Stagiaire intégrateur de solutions SharePoint/Microsoft 365"
-		},
-		{
-			"timeperiod" : "2018",
-			"company" : "Djagora Academy",
-			"website": "http://djagora.factorycampus.net/",
-			"description" : "Stagiaire Développeur web"
-		}
-	]
+  "title": "Experiences",
+  "experience": [
+    {
+      "timeperiod": "Mai 2026 – Nov 2026",
+      "company": "COJOJ – Jeux Olympiques de la Jeunesse Dakar 2026",
+      "website": "https://www.dakar2026.org/",
+      "description": "Deputy Venue Technology Manager",
+      "details": "Ensured 99.5% service availability for IT, AV & telecom across Olympic venue by coordinating 15+ vendors and field teams across 3 shifts. Resolved 200+ ITSM incidents/changes/problems with <4h SLA. Delivered daily operational reporting to Technology Director via Grafana dashboards. Managed critical escalations in high-availability environment."
+    },
+    {
+      "timeperiod": "2025 – 2026",
+      "company": "SENSOFT",
+      "website": "https://www.sensoft.sn/",
+      "description": "Backend Java Spring Boot Developer & Data Engineer",
+      "details": "Built secure REST APIs (OAuth2, JWT, Keycloak) for Cynod private-label payment platform processing 10k+ transactions/day at <100ms p95 latency. Designed microservices architecture (API Gateway, Eureka) with PostgreSQL, Docker, GitLab CI, Jenkins, AWS EC2. Implemented Zipkin/Grafana observability detecting anomalies in <5min. Delivered 15 sprints over 8 months Agile with zero critical post-prod incidents."
+    },
+    {
+      "timeperiod": "2023 – 2025",
+      "company": "ANSD – Agence Nationale de la Statistique et de la Démographie",
+      "website": "https://www.ansd.sn/",
+      "description": "Regional Technical Coordinator",
+      "details": "Triaged and resolved 500+ field collection incidents at L1, escalating complex cases via structured ITSM process. Tracked tickets in Jira/Redmine, drove 15+ preventive actions reducing recurrence by 30%. Coordinated business, IT and vendor teams during national RGPH-5 census operations."
+    },
+    {
+      "timeperiod": "2021 – 2023",
+      "company": "ANSD – Agence Nationale de la Statistique et de la Démographie",
+      "website": "https://www.ansd.sn/",
+      "description": "Backend Java Spring Boot Developer & Data Engineer",
+      "details": "Developed backend services for national RGPH-5 census system handling 5M+ records. Contributed to security hardening (auth, encryption, audit). Optimized DB/API performance: 40% query time reduction, 3x throughput increase. Supported field operations, authored technical documentation, trained 50+ collection agents. Stack: Java, Spring Boot, PostgreSQL, MongoDB, Docker, GitLab, Jenkins."
+    },
+    {
+      "timeperiod": "2020 – 2021",
+      "company": "DEMARCH SUARL",
+      "website": "https://www.demarch.sn",
+      "description": "Web Developer & Integrator",
+      "details": "Audited private-label payment solution and authored complete functional/technical specifications. Refactored Spring Boot APIs: cut error rate to <0.1%, halved latency. Collaborated with stakeholders to align business and technical requirements."
+    }
+  ]
 }

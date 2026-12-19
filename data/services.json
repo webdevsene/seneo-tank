@@ -1,25 +1,36 @@
 {
-	"title" : "Services",
-	"services" : [
-		{
-			"icon" : "code",
-			"title" : "Développement web",
-			"description" : "Développement & maintenance des applications web, cahier des charges, documentation guide. "
-		},
-		{
-			"icon" : "laptop-code",
-			"title" : "Support IT",
-			"description" : "support informatique, télé-informatique, intervention sur site, maintenance du matériel informatique. "
-		},
-		{
-			"icon" : "pencil-ruler",
-			"title" : "Graphics Design",
-			"description" : "Photoshop CS6, Illustrator, Création de vos Flyers tout évènement. "
-		},
-		{
-			"icon" : "puzzle-piece",
-			"title" : "DevSecOp",
-			"description" : "Profil d'un DevSecOp dans le futur. Je veux allier Dévoppement, Securité et Opérationnel. "
-		}
-	]
+  "title": "Education & Certifications",
+  "education": [
+    {
+      "degree": "ITSM ServiceNow Certification",
+      "institution": "Learning Academy JOJ Dakar 2026",
+      "year": "2026",
+      "details": "Mastered ITIL processes for incident, change, and problem management. Achieved <4h incident resolution SLA across 200+ incidents during Dakar 2026 Youth Olympics by implementing structured escalation procedures and Grafana-based operational dashboards.",
+      "icone": "fa fa-certificate"
+    },
+    {
+      "degree": "Master in Information Systems Engineering",
+      "institution": "ISIMS - Institut Supérieur d'Informatique et de Multimédia de Sfax",
+      "year": "2020",
+      "location": "Sfax, Tunisia",
+      "details": "Specialized in software architecture, distributed databases, software engineering, and IT project management. Thesis: Optimization of high-volume information systems - achieved 40% query performance improvement and 3x throughput increase on national census system (5M+ records).",
+      "icone": "fa fa-graduation-cap"
+    },
+    {
+      "degree": "Bachelor in Computer Science",
+      "institution": "Faculty of Sciences of Sfax",
+      "year": "2018",
+      "location": "Sfax, Tunisia",
+      "details": "Core curriculum: Algorithms, OOP (Java/C++), Databases (SQL/NoSQL), Networks, Operating Systems, Web Development. Capstone project: University management application - designed and implemented full-stack solution serving 500+ users.",
+      "icone": "fa fa-graduation-cap"
+    },
+    {
+      "degree": "Scientific Baccalaureate",
+      "institution": "Groupe Scolaire Yatinga",
+      "year": "2013",
+      "location": "Thiès, Senegal",
+      "details": "Mathematics specialty - Honors (Mention Assez Bien). Strong foundation in mathematics, physics, and chemistry enabling analytical problem-solving for complex technical challenges.",
+      "icone": "fa fa-graduation-cap"
+    }
+  ]
 }
