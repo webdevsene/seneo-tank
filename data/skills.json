@@ -1,15 +1,45 @@
 {
   "title": "Skills",
   "skills": {
-    "Java Spring Boot": "Built high-performance REST APIs handling 10k+ requests/day at <100ms p95 latency with OAuth2/JWT/Keycloak for Cynod fintech platform, reducing error rate to <0.1%",
-    "Microservices Architecture": "Designed and implemented API Gateway, Eureka service discovery, Docker containerization, GitLab CI/Jenkins pipelines, and AWS EC2 deployment for resilient distributed systems",
-    "Observability & Monitoring": "Deployed Zipkin/Grafana stack detecting anomalies in <5min, created real-time dashboards tracking 200+ ITSM incidents/month with <4h SLA compliance",
-    "PostgreSQL & MongoDB Optimization": "Optimized database queries achieving 40% latency reduction and 3x throughput increase on national RGPH-5 system processing 5M+ records",
-    "ITSM ServiceNow": "Managed incidents/changes/problems with <4h resolution SLA, implemented 15+ preventive actions reducing incident recurrence by 30%",
-    "Technical Coordination & Agile Delivery": "Led 15+ vendors and field teams across 3 shifts for Dakar 2026 Youth Olympics, delivered 15 sprints over 8 months with zero critical post-production incidents",
-    "Data Engineering": "Designed data collection/validation pipelines for massive datasets (RGPH-5, AGRIDATA, NINEA), supported 50+ field agents with technical documentation and training",
-    "API Security": "Implemented OAuth2, JWT, Keycloak, encryption, and audit logging for fintech payment platforms handling sensitive financial transactions",
-    "DevOps Toolchain": "Automated CI/CD pipelines with GitLab CI, Jenkins, Docker, AWS EC2; integrated Grafana, Zipkin, Jira, Redmine, ClickUp for end-to-end observability and project tracking",
-    "Languages": "French (fluent), English (professional) - technical documentation, executive reporting, international coordination"
+    "Java Spring Boot": {
+      "level": 95,
+      "description": "Built high-performance REST APIs handling 10k+ requests/day at <100ms p95 latency with OAuth2/JWT/Keycloak for Cynod fintech platform, reducing error rate to <0.1%"
+    },
+    "Microservices Architecture": {
+      "level": 90,
+      "description": "Designed and implemented API Gateway, Eureka service discovery, Docker containerization, GitLab CI/Jenkins pipelines, and AWS EC2 deployment for resilient distributed systems"
+    },
+    "Observability & Monitoring": {
+      "level": 85,
+      "description": "Deployed Zipkin/Grafana stack detecting anomalies in <5min, created real-time dashboards tracking 200+ ITSM incidents/month with <4h SLA compliance"
+    },
+    "PostgreSQL & MongoDB Optimization": {
+      "level": 88,
+      "description": "Optimized database queries achieving 40% latency reduction and 3x throughput increase on national RGPH-5 system processing 5M+ records"
+    },
+    "ITSM ServiceNow": {
+      "level": 82,
+      "description": "Managed incidents/changes/problems with <4h resolution SLA, implemented 15+ preventive actions reducing incident recurrence by 30%"
+    },
+    "Technical Coordination & Agile Delivery": {
+      "level": 92,
+      "description": "Led 15+ vendors and field teams across 3 shifts for Dakar 2026 Youth Olympics, delivered 15 sprints over 8 months with zero critical post-production incidents"
+    },
+    "Data Engineering": {
+      "level": 87,
+      "description": "Designed data collection/validation pipelines for massive datasets (RGPH-5, AGRIDATA, NINEA), supported 50+ field agents with technical documentation and training"
+    },
+    "API Security": {
+      "level": 90,
+      "description": "Implemented OAuth2, JWT, Keycloak, encryption, and audit logging for fintech payment platforms handling sensitive financial transactions"
+    },
+    "DevOps Toolchain": {
+      "level": 85,
+      "description": "Automated CI/CD pipelines with GitLab CI, Jenkins, Docker, AWS EC2; integrated Grafana, Zipkin, Jira, Redmine, ClickUp for end-to-end observability and project tracking"
+    },
+    "Languages": {
+      "level": 95,
+      "description": "French (fluent), English (professional) - technical documentation, executive reporting, international coordination"
+    }
   }
 }
